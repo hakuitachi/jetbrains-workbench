@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Worktree Workbench and Sheet Bench</title>
+  <meta name="description" content="Worktree Workbench and Sheet Bench run locally in the IDE with no telemetry. Only Pro license activation, validation, and deactivation call Creem.">
+  <link rel="canonical" href="https://jetbrains-workbench.vercel.app/privacy/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/assets/worktree-workbench-icon.svg" width="26" height="26" alt="">
+        <span>Workbench</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/worktree-workbench/">Worktree Workbench</a>
+        <a href="/sheet-bench/">Sheet Bench</a>
+        <a class="hide-sm" href="/privacy/" aria-current="page">Privacy</a>
+        <a class="nav-cta" href="/#plugins">Get the plugins</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap prose">
+    <p class="eyebrow">Privacy</p>
+    <h1>Local in the IDE. License checks only for Pro.</h1>
+    <p>This policy covers the Worktree Workbench and Sheet Bench plugins, version 0.2.0, distributed as GitHub Release zips. It does not describe this website’s hosting logs.</p>
+
+    <h2>What stays on your machine</h2>
+    <p>Both plugins run inside the IDE. Worktree Workbench runs local git commands. Sheet Bench reads and, with Pro, writes local workbook files. Neither plugin includes telemetry, analytics, or advertising.</p>
+    <ul>
+      <li>Repository contents, diffs, and worktree paths are not uploaded by the plugin.</li>
+      <li>Workbook contents are not uploaded by the plugin.</li>
+      <li>There is no plugin account.</li>
+    </ul>
+
+    <h2>The only network calls</h2>
+    <p>The free core does not need the network. If you activate Pro, license activation, validation, and deactivation call:</p>
+    <ul>
+      <li><code>https://api.creem.io/<wbr>v1/client/<wbr>licenses/activate</code></li>
+      <li><code>https://api.creem.io/<wbr>v1/client/<wbr>licenses/validate</code></li>
+      <li><code>https://api.creem.io/<wbr>v1/client/<wbr>licenses/deactivate</code></li>
+    </ul>
+    <p>Those requests carry the license key and an activation instance identifier so Creem can confirm the license. They do not carry source code or workbook contents.</p>
+
+    <h2>Where the license is stored</h2>
+    <p>The license key and the activation instance id are stored locally in the IntelliJ PasswordSafe. The time of the last successful validation is stored locally so Pro can keep working for a 7-day offline grace period if the license server cannot be reached.</p>
+
+    <h2>Checkout</h2>
+    <p>Buying Pro happens on Creem’s checkout pages, outside the IDE. Creem’s own terms and privacy policy apply to payment. This page does not cover that checkout.</p>
+
+    <h2>Changes</h2>
+    <p>If a later plugin version changes what is sent or stored, this page will be updated with that version.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/worktree-workbench-icon.svg" width="26" height="26" alt="">
+            <span>Workbench</span>
+          </a>
+          <p>Local-first IntelliJ Platform plugins. Free core from GitHub. Pro is a one-time license.</p>
+        </div>
+        <div>
+          <h2>Plugins</h2>
+          <ul>
+            <li><a href="/worktree-workbench/">Worktree Workbench</a></li>
+            <li><a href="/sheet-bench/">Sheet Bench</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Downloads</h2>
+          <ul>
+            <li><a href="https://github.com/hakuitachi/worktree-workbench/releases/latest">Worktree Workbench release</a></li>
+            <li><a href="https://github.com/hakuitachi/sheet-bench/releases/latest">Sheet Bench release</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Also from us</h2>
+          <ul>
+            <li><a href="https://labbench-index.vercel.app">LabBench Index</a></li>
+            <li><a href="https://draftledger.store">Draft &amp; Ledger</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>For IntelliJ-based IDEs, 2024.2 and newer.</span>
+        <span>Not affiliated with JetBrains. IntelliJ IDEA and PyCharm are trademarks of JetBrains s.r.o.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

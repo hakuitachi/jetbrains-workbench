@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sheet Bench — Excel .xlsx viewer and editor for IntelliJ</title>
+  <meta name="description" content="View Excel .xlsx and .xlsm workbooks inside IntelliJ-based IDEs. Free core download. Pro is $39 once and adds editing, save, and workbook comparison.">
+  <link rel="canonical" href="https://jetbrains-workbench.vercel.app/sheet-bench/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <meta property="og:title" content="Sheet Bench">
+  <meta property="og:description" content="View, and with Pro edit and compare, Excel workbooks inside the IDE.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jetbrains-workbench.vercel.app/sheet-bench/">
+  <meta property="og:image" content="https://jetbrains-workbench.vercel.app/assets/sheetbench-01-overview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Sheet Bench",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareVersion": "0.2.0",
+      "description": "IntelliJ Platform plugin that views Excel .xlsx and .xlsm workbooks in the IDE. The free core covers viewing and search. Pro adds editing, save, and workbook comparison.",
+      "url": "https://jetbrains-workbench.vercel.app/sheet-bench/",
+      "image": "https://jetbrains-workbench.vercel.app/assets/sheetbench-01-overview.png",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free core",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://github.com/hakuitachi/sheet-bench/releases/latest"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro, one-time",
+          "price": "39",
+          "priceCurrency": "USD",
+          "url": "https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is free in Sheet Bench?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The free core opens .xlsx and .xlsm workbooks, with one tab per worksheet, paged tables, merged cells, date and number formats, an optional frozen header row, and search and filter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Pro add?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pro unlocks editing values and formulas, inserting and deleting rows and columns, copy, paste, and fill down, saving the workbook, and comparing it with another workbook. It is a one-time $39 license."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Sheet Bench replace the CSV editor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Sheet Bench opens .xlsx and .xlsm files. CSV and TSV files keep the editors they already use. Legacy .xls files are not supported."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download the zip from the GitHub Release, then use Settings, Plugins, the gear icon, and Install Plugin from Disk. Restart the IDE when asked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the plugin upload workbook contents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Workbooks stay in the IDE. There is no telemetry. Only Pro license activation, validation, and deactivation contact Creem."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/assets/worktree-workbench-icon.svg" width="26" height="26" alt="">
+        <span>Workbench</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/worktree-workbench/">Worktree Workbench</a>
+        <a href="/sheet-bench/" aria-current="page">Sheet Bench</a>
+        <a class="hide-sm" href="/privacy/">Privacy</a>
+        <a class="nav-cta" href="/#plugins">Get the plugins</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="product-hero">
+      <div class="wrap product-hero-grid">
+        <div>
+          <a class="crumb" href="/">Workbench / Sheet Bench</a>
+          <p class="eyebrow">Version 0.2.0 · Free core + Pro</p>
+          <h1>Excel workbooks, open beside your code.</h1>
+          <p class="lede">Sheet Bench opens <code>.xlsx</code> and <code>.xlsm</code> files in the IDE, one tab per worksheet. The free core covers viewing, formats, and search. Pro adds editing, save, and cell-by-cell comparison. CSV and TSV keep their existing editors.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/hakuitachi/sheet-bench/releases/latest">Download free core</a>
+            <a class="btn btn-secondary" href="https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT">Buy Pro · $39 once</a>
+          </div>
+          <div class="chips">
+            <span class="pill">.xlsx</span>
+            <span class="pill">.xlsm</span>
+            <span class="pill">2024.2+</span>
+            <span class="pill">Local files</span>
+          </div>
+        </div>
+        <figure class="shot-frame">
+          <img src="/assets/sheetbench-01-overview.png" width="1600" height="1000" alt="Sheet Bench showing an Excel worksheet with sheet tabs, merged header, formatted numbers, and a frozen header row">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="section-head">
+          <p class="kicker">Viewing</p>
+          <h2>Read the workbook without leaving the project.</h2>
+          <p>Large sheets use a paged table instead of a widget for every row. Formats stay visible, and search narrows the rows you care about.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"></span><div><strong>One tab per worksheet</strong><span>Move between sheets the way you move between editor tabs.</span></div></li>
+          <li><span class="check" aria-hidden="true"></span><div><strong>Formats you can read</strong><span>Merged cells, date and number formats, and an optional frozen header row.</span></div></li>
+          <li><span class="check" aria-hidden="true"></span><div><strong>Search and filter</strong><span>Search a sheet and keep the rows that match.</span></div></li>
+          <li><span class="check" aria-hidden="true"></span><div><strong>Pro editing and compare</strong><span>Change values and formulas, insert or delete rows and columns, copy, paste, and fill down, then compare with another workbook.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Preview</p>
+          <h2>Edit, then compare cell by cell</h2>
+          <p>The second preview shows Pro editing and comparison. The free core is the viewer: tabs, paging, formats, and search.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot-frame">
+            <img src="/assets/sheetbench-02-edit-and-compare.png" width="1600" height="1000" alt="Sheet Bench editing a worksheet beside a comparison listing sheet, cell, old value, and new value">
+            <figcaption>Pro: edit cells and formulas, then compare the open workbook with another file. Differences list sheet, cell address, old value, and new value.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Free vs Pro</p>
+          <h2>View for free. Edit and compare with Pro.</h2>
+          <p>Pro is $39, paid once.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Feature</th><th scope="col">Free core</th><th scope="col">Pro · $39 once</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Open .xlsx and .xlsm, one tab per worksheet</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Paged tables for large sheets</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Merged cells, date and number formats, frozen header row</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Search a sheet and filter matching rows</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Edit values and formulas</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Insert or delete rows and columns</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Copy, paste, and fill down, including TSV ranges</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Save on a background thread</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Compare with another workbook, cell by cell</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Saving keeps styles, formulas, charts, and other workbook parts when Apache POI can round-trip them. The original file is replaced only after the new file has been fully written and opened successfully. Sheet Bench does not claim legacy <code>.xls</code> support, pivot tables, or formula recalculation.</p>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Install</p>
+          <h2>Install Plugin from Disk</h2>
+          <p>Download <code>sheetbench-0.2.0.zip</code> from the release, then install it from disk.</p>
+        </div>
+        <ol class="steps">
+        <li><strong>Download the zip</strong><span>Get the plugin archive from the latest GitHub Release. Keep the <code>.zip</code> as it is. Do not unpack it.</span></li>
+        <li><strong>Open plugin settings</strong><span>In the IDE, open <strong>Settings</strong> (on macOS, <strong>Preferences</strong>) and go to <strong>Plugins</strong>.</span></li>
+        <li><strong>Install from disk</strong><span>Click the gear icon, choose <strong>Install Plugin from Disk…</strong>, and select <code>sheetbench-0.2.0.zip</code>.</span></li>
+        <li><strong>Restart the IDE</strong><span>Restart when prompted. The free core is ready. Activate Pro later in license settings if you want the paid features.</span></li>
+      </ol>
+      <p class="note">Settings → Plugins → Gear → Install Plugin from Disk. IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, 2024.2 and newer.</p>
+        <p class="note">Activate Pro under Settings → Tools → Sheet Bench. Compare is also available from Tools → Compare Excel Workbooks… when Pro is active.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ</p>
+          <h2>Sheet Bench questions</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What is free in Sheet Bench?</summary>
+            <p>The free core opens .xlsx and .xlsm workbooks, with one tab per worksheet, paged tables, merged cells, date and number formats, an optional frozen header row, and search and filter.</p>
+          </details>
+          <details>
+            <summary>What does Pro add?</summary>
+            <p>Pro unlocks editing values and formulas, inserting and deleting rows and columns, copy, paste, and fill down, saving the workbook, and comparing it with another workbook. It is a one-time $39 license.</p>
+          </details>
+          <details>
+            <summary>Does Sheet Bench replace the CSV editor?</summary>
+            <p>No. Sheet Bench opens .xlsx and .xlsm files. CSV and TSV files keep the editors they already use. Legacy .xls files are not supported.</p>
+          </details>
+          <details>
+            <summary>How do I install it?</summary>
+            <p>Download the zip from the GitHub Release, then use Settings, Plugins, the gear icon, and Install Plugin from Disk. Restart the IDE when asked.</p>
+          </details>
+          <details>
+            <summary>Does the plugin upload workbook contents?</summary>
+            <p>No. Workbooks stay in the IDE. There is no telemetry. Only Pro license activation, validation, and deactivation contact Creem.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap cta-band">
+        <div>
+          <h2>Open a workbook with the free core.</h2>
+          <p>Add the $39 Pro license when you need to edit, save, or compare.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://github.com/hakuitachi/sheet-bench/releases/latest">Download free core</a>
+          <a class="btn btn-secondary" href="https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT">Buy Pro · $39</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/worktree-workbench-icon.svg" width="26" height="26" alt="">
+            <span>Workbench</span>
+          </a>
+          <p>Local-first IntelliJ Platform plugins. Free core from GitHub. Pro is a one-time license.</p>
+        </div>
+        <div>
+          <h2>Plugins</h2>
+          <ul>
+            <li><a href="/worktree-workbench/">Worktree Workbench</a></li>
+            <li><a href="/sheet-bench/">Sheet Bench</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Downloads</h2>
+          <ul>
+            <li><a href="https://github.com/hakuitachi/worktree-workbench/releases/latest">Worktree Workbench release</a></li>
+            <li><a href="https://github.com/hakuitachi/sheet-bench/releases/latest">Sheet Bench release</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Also from us</h2>
+          <ul>
+            <li><a href="https://labbench-index.vercel.app">LabBench Index</a></li>
+            <li><a href="https://draftledger.store">Draft &amp; Ledger</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>For IntelliJ-based IDEs, 2024.2 and newer.</span>
+        <span>Not affiliated with JetBrains. IntelliJ IDEA and PyCharm are trademarks of JetBrains s.r.o.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

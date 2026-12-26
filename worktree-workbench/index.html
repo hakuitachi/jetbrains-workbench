@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worktree Workbench — Parallel git worktrees in IntelliJ</title>
+  <meta name="description" content="List every git worktree in one IntelliJ tool window. Free core download. Pro is $29 once and adds worktree creation, pruning, and agent terminals.">
+  <link rel="canonical" href="https://jetbrains-workbench.vercel.app/worktree-workbench/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <meta property="og:title" content="Worktree Workbench">
+  <meta property="og:description" content="Parallel git worktrees and one-click AI agent terminals, inside IntelliJ-based IDEs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jetbrains-workbench.vercel.app/worktree-workbench/">
+  <meta property="og:image" content="https://jetbrains-workbench.vercel.app/assets/01-workbench-overview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Worktree Workbench",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareVersion": "0.2.0",
+      "description": "IntelliJ Platform plugin that lists git worktrees in one tool window. The free core covers listing, opening, and safe removal. Pro adds worktree creation, pruning, and agent terminals.",
+      "url": "https://jetbrains-workbench.vercel.app/worktree-workbench/",
+      "image": "https://jetbrains-workbench.vercel.app/assets/01-workbench-overview.png",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free core",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://github.com/hakuitachi/worktree-workbench/releases/latest"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro, one-time",
+          "price": "29",
+          "priceCurrency": "USD",
+          "url": "https://www.creem.io/payment/prod_4NhPAhmVzo1Cr5J1MEPYFx"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is free in Worktree Workbench?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The free core lists every git worktree with branch, path, dirty counts, and ahead/behind, opens a worktree in a new IDE window, and includes safe remove plus the read-only status and diff inspector."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Pro add?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pro unlocks creating worktrees, pruning stale worktrees, agent terminals, batch status refresh, and custom command presets. It is a one-time $29 license."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Download the zip from the GitHub Release, then use Settings, Plugins, the gear icon, and Install Plugin from Disk. Restart the IDE when asked."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it need an AI agent installed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Agent CLIs such as Claude Code, Codex, and aider are optional and not bundled. Pro runs the command you configure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the plugin send repository data anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Git commands run locally. There is no telemetry. Only Pro license activation, validation, and deactivation contact Creem."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/assets/worktree-workbench-icon.svg" width="26" height="26" alt="">
+        <span>Workbench</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/worktree-workbench/" aria-current="page">Worktree Workbench</a>
+        <a href="/sheet-bench/">Sheet Bench</a>
+        <a class="hide-sm" href="/privacy/">Privacy</a>
+        <a class="nav-cta" href="/#plugins">Get the plugins</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="product-hero">
+      <div class="wrap product-hero-grid">
+        <div>
+          <a class="crumb" href="/">Workbench / Worktree Workbench</a>
+          <p class="eyebrow">Version 0.2.0 · Free core + Pro</p>
+          <h1>Every git worktree, in one tool window.</h1>
+          <p class="lede">Worktree Workbench lists branch, path, dirty counts, and ahead/behind for each worktree, and opens any of them in a new IDE window. Pro adds creation, pruning, and one-click terminals for Claude Code, Codex, aider, or any CLI.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/hakuitachi/worktree-workbench/releases/latest">Download free core</a>
+            <a class="btn btn-secondary" href="https://www.creem.io/payment/prod_4NhPAhmVzo1Cr5J1MEPYFx">Buy Pro · $29 once</a>
+          </div>
+          <div class="chips">
+            <span class="pill">IntelliJ IDEA</span>
+            <span class="pill">PyCharm</span>
+            <span class="pill">2024.2+</span>
+            <span class="pill">Local git</span>
+          </div>
+        </div>
+        <figure class="shot-frame">
+          <img src="/assets/01-workbench-overview.png" width="1600" height="912" alt="Worktree Workbench tool window listing a main worktree and three linked worktrees with branch, path, dirty counts, ahead/behind, and agent activity">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="section-head">
+          <p class="kicker">Why it exists</p>
+          <h2>Parallel branches without losing track of the checkout.</h2>
+          <p>One repository, several worktrees, and often one coding agent per worktree. The tool window is the map: what is dirty, what is ahead, and which worktree already has a terminal.</p>
+        </div>
+        <ul class="feature-list">
+          <li><span class="check" aria-hidden="true"></span><div><strong>Every worktree in one list</strong><span>Branch or detached HEAD, path, staged, unstaged, and untracked counts, ahead/behind versus upstream, plus locked and prunable markers.</span></div></li>
+          <li><span class="check" aria-hidden="true"></span><div><strong>Always read from git</strong><span>The list is rebuilt from <code>git worktree list --porcelain</code> when you open the panel, after plugin actions, and when the repository changes, including changes made in an external terminal.</span></div></li>
+          <li><span class="check" aria-hidden="true"></span><div><strong>Safe cleanup</strong><span>Removing a dirty worktree shows exact counts and asks for confirmation. The main worktree and the worktree you have open are protected.</span></div></li>
+          <li><span class="check" aria-hidden="true"></span><div><strong>Background git</strong><span>Git commands run off the UI thread with a timeout, so opening the panel does not freeze the IDE.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Preview</p>
+          <h2>Safety checks and a local git engine</h2>
+          <p>Creation checks, removal guardrails, and the read-only inspector. Creating and pruning are Pro. Removal and inspection stay in the free core.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot-frame">
+            <img src="/assets/02-safety-and-workflow.png" width="1600" height="1000" alt="Three panels showing strict worktree creation validation, dirty-worktree removal confirmation, and a read-only status inspector">
+            <figcaption>Create validation, removal guardrails, and the read-only status inspector. Creating and pruning are Pro. Removal and inspection stay in the free core.</figcaption>
+          </figure>
+          <figure class="shot-frame">
+            <img src="/assets/03-architecture-local-first.png" width="1600" height="1000" alt="Architecture diagram of the Worktree Workbench tool window, local git engine, and agent terminals">
+            <figcaption>Git work stays local. In 0.2.0, the only network calls are Pro license activation, validation, and deactivation.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Free vs Pro</p>
+          <h2>Free core for the map. Pro for the workflow.</h2>
+          <p>Pro is $29, paid once.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Feature</th><th scope="col">Free core</th><th scope="col">Pro · $29 once</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">List worktrees with branch, path, dirty counts, and ahead/behind</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Open a worktree in a new IDE window</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Safe remove, with dirty counts and confirmation</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Read-only status and diff inspector</th><td class="mark-yes">Included</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Create a worktree, with validation and default paths</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Prune stale worktree entries</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Agent terminals with named, reusable tabs</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Batch status refresh</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+              <tr><th scope="row">Custom command presets</th><td class="mark-no">—</td><td class="mark-yes">Included</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Install</p>
+          <h2>Install Plugin from Disk</h2>
+          <p>Download <code>worktree-workbench-0.2.0.zip</code> from the release, then install it from disk.</p>
+        </div>
+        <ol class="steps">
+        <li><strong>Download the zip</strong><span>Get the plugin archive from the latest GitHub Release. Keep the <code>.zip</code> as it is. Do not unpack it.</span></li>
+        <li><strong>Open plugin settings</strong><span>In the IDE, open <strong>Settings</strong> (on macOS, <strong>Preferences</strong>) and go to <strong>Plugins</strong>.</span></li>
+        <li><strong>Install from disk</strong><span>Click the gear icon, choose <strong>Install Plugin from Disk…</strong>, and select <code>worktree-workbench-0.2.0.zip</code>.</span></li>
+        <li><strong>Restart the IDE</strong><span>Restart when prompted. The free core is ready. Activate Pro later in license settings if you want the paid features.</span></li>
+      </ol>
+      <p class="note">Settings → Plugins → Gear → Install Plugin from Disk. IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, 2024.2 and newer.</p>
+        <p class="note">Activate Pro under Settings → Tools → Worktree Workbench Pro License. Requires git on your PATH. The IDE Terminal plugin is used for agent tabs when it is available; otherwise an external terminal command can be configured.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ</p>
+          <h2>Worktree Workbench questions</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What is free in Worktree Workbench?</summary>
+            <p>The free core lists every git worktree with branch, path, dirty counts, and ahead/behind, opens a worktree in a new IDE window, and includes safe remove plus the read-only status and diff inspector.</p>
+          </details>
+          <details>
+            <summary>What does Pro add?</summary>
+            <p>Pro unlocks creating worktrees, pruning stale worktrees, agent terminals, batch status refresh, and custom command presets. It is a one-time $29 license.</p>
+          </details>
+          <details>
+            <summary>How do I install it?</summary>
+            <p>Download the zip from the GitHub Release, then use Settings, Plugins, the gear icon, and Install Plugin from Disk. Restart the IDE when asked.</p>
+          </details>
+          <details>
+            <summary>Does it need an AI agent installed?</summary>
+            <p>No. Agent CLIs such as Claude Code, Codex, and aider are optional and not bundled. Pro runs the command you configure.</p>
+          </details>
+          <details>
+            <summary>Does the plugin send repository data anywhere?</summary>
+            <p>No. Git commands run locally. There is no telemetry. Only Pro license activation, validation, and deactivation contact Creem.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap cta-band">
+        <div>
+          <h2>Start with the free core.</h2>
+          <p>Add the $29 Pro license when you want creation, pruning, and agent terminals.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://github.com/hakuitachi/worktree-workbench/releases/latest">Download free core</a>
+          <a class="btn btn-secondary" href="https://www.creem.io/payment/prod_4NhPAhmVzo1Cr5J1MEPYFx">Buy Pro · $29</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img src="/assets/worktree-workbench-icon.svg" width="26" height="26" alt="">
+            <span>Workbench</span>
+          </a>
+          <p>Local-first IntelliJ Platform plugins. Free core from GitHub. Pro is a one-time license.</p>
+        </div>
+        <div>
+          <h2>Plugins</h2>
+          <ul>
+            <li><a href="/worktree-workbench/">Worktree Workbench</a></li>
+            <li><a href="/sheet-bench/">Sheet Bench</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Downloads</h2>
+          <ul>
+            <li><a href="https://github.com/hakuitachi/worktree-workbench/releases/latest">Worktree Workbench release</a></li>
+            <li><a href="https://github.com/hakuitachi/sheet-bench/releases/latest">Sheet Bench release</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Also from us</h2>
+          <ul>
+            <li><a href="https://labbench-index.vercel.app">LabBench Index</a></li>
+            <li><a href="https://draftledger.store">Draft &amp; Ledger</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>For IntelliJ-based IDEs, 2024.2 and newer.</span>
+        <span>Not affiliated with JetBrains. IntelliJ IDEA and PyCharm are trademarks of JetBrains s.r.o.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
