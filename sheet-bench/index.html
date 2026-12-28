@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sheet Bench — Excel .xlsx viewer and editor for IntelliJ</title>
-  <meta name="description" content="View Excel .xlsx and .xlsm workbooks inside IntelliJ-based IDEs. Free core download. Pro is $39 once and adds editing, save, and workbook comparison.">
+  <title>Open Excel .xlsx files in IntelliJ IDEA — Sheet Bench</title>
+  <meta name="description" content="Open and view Excel .xlsx and .xlsm files inside IntelliJ IDEA. The free core shows worksheets, formats, and search. Pro adds editing, save, and workbook comparison.">
   <link rel="canonical" href="https://jetbrains-workbench.vercel.app/sheet-bench/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <meta property="og:title" content="Sheet Bench">
+  <meta property="og:title" content="Open Excel .xlsx files in IntelliJ IDEA — Sheet Bench">
   <meta property="og:description" content="View, and with Pro edit and compare, Excel workbooks inside the IDE.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jetbrains-workbench.vercel.app/sheet-bench/">
@@ -47,6 +47,22 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I open an Excel .xlsx file in IntelliJ IDEA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Starting with IntelliJ IDEA 2024.1, double-clicking an .xlsx file opens it in the IDE instead of Excel, and that editor does not show the workbook as a worksheet table. After Sheet Bench is installed and the IDE is restarted, open the .xlsx or .xlsm file from the Project view. Each worksheet opens as its own tab. The free core is the viewer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I compare two Excel workbooks in IntelliJ IDEA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sheet Bench Pro can compare the open workbook with another workbook, cell by cell. The difference list shows the sheet, cell address, old value, and new value. When Pro is active, compare is also available from Tools, Compare Excel Workbooks. The free core does not include comparison."
+          }
+        },
         {
           "@type": "Question",
           "name": "What is free in Sheet Bench?",
@@ -233,6 +249,14 @@
           <h2>Sheet Bench questions</h2>
         </div>
         <div class="faq">
+          <details>
+            <summary>How do I open an Excel .xlsx file in IntelliJ IDEA?</summary>
+            <p>Starting with IntelliJ IDEA 2024.1, double-clicking an .xlsx file opens it in the IDE instead of Excel, and that editor does not show the workbook as a worksheet table. After Sheet Bench is installed and the IDE is restarted, open the .xlsx or .xlsm file from the Project view. Each worksheet opens as its own tab. The free core is the viewer.</p>
+          </details>
+          <details>
+            <summary>How can I compare two Excel workbooks in IntelliJ IDEA?</summary>
+            <p>Sheet Bench Pro can compare the open workbook with another workbook, cell by cell. The difference list shows the sheet, cell address, old value, and new value. When Pro is active, compare is also available from Tools → Compare Excel Workbooks…. The free core does not include comparison.</p>
+          </details>
           <details open>
             <summary>What is free in Sheet Bench?</summary>
             <p>The free core opens .xlsx and .xlsm workbooks, with one tab per worksheet, paged tables, merged cells, date and number formats, an optional frozen header row, and search and filter.</p>
