@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Worktree Workbench — Parallel git worktrees in IntelliJ</title>
-  <meta name="description" content="List every git worktree in one IntelliJ tool window. Free core download. Pro is $29 once and adds worktree creation, pruning, and agent terminals.">
+  <title>Manage git worktrees in IntelliJ IDEA — Worktree Workbench</title>
+  <meta name="description" content="Manage git worktrees in IntelliJ IDEA from one tool window: branch, path, dirty counts, and ahead/behind. Free core download. Pro adds creation, pruning, and agent terminals.">
   <link rel="canonical" href="https://jetbrains-workbench.vercel.app/worktree-workbench/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <meta property="og:title" content="Worktree Workbench">
+  <meta property="og:title" content="Manage git worktrees in IntelliJ IDEA — Worktree Workbench">
   <meta property="og:description" content="Parallel git worktrees and one-click AI agent terminals, inside IntelliJ-based IDEs.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jetbrains-workbench.vercel.app/worktree-workbench/">
@@ -47,6 +47,14 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I manage git worktrees in IntelliJ IDEA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IntelliJ IDEA already has a Worktrees tab in the Git tool window when the repository has more than one worktree. Worktree Workbench adds a separate tool window that lists each worktree with its branch, path, staged, unstaged, and untracked counts, and ahead/behind. The free core can open a worktree in a new IDE window and remove a worktree after showing the dirty counts. Creating and pruning worktrees are Pro features."
+          }
+        },
         {
           "@type": "Question",
           "name": "What is free in Worktree Workbench?",
@@ -236,6 +244,10 @@
           <h2>Worktree Workbench questions</h2>
         </div>
         <div class="faq">
+          <details>
+            <summary>How do I manage git worktrees in IntelliJ IDEA?</summary>
+            <p>IntelliJ IDEA already has a Worktrees tab in the Git tool window when the repository has more than one worktree. Worktree Workbench adds a separate tool window that lists each worktree with its branch, path, staged, unstaged, and untracked counts, and ahead/behind. The free core can open a worktree in a new IDE window and remove a worktree after showing the dirty counts. Creating and pruning worktrees are Pro features.</p>
+          </details>
           <details open>
             <summary>What is free in Worktree Workbench?</summary>
             <p>The free core lists every git worktree with branch, path, dirty counts, and ahead/behind, opens a worktree in a new IDE window, and includes safe remove plus the read-only status and diff inspector.</p>
