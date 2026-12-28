@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <plugin id="dev.worktreeworkbench.plugin" url="https://github.com/hakuitachi/worktree-workbench/releases/download/v0.2.1/worktree-workbench-0.2.1.zip" version="0.2.1">
+    <idea-version since-build="242"/>
+    <name>Worktree Workbench</name>
+    <vendor>Worktree Workbench</vendor>
+  </plugin>
+  <plugin id="dev.worktreeworkbench.sheetbench" url="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip" version="0.2.1">
+    <idea-version since-build="242"/>
+    <name>Sheet Bench (Excel XLSX Viewer, Editor &amp; Diff)</name>
+    <vendor>Worktree Workbench</vendor>
+  </plugin>
+</plugins>

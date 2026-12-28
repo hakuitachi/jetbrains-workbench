@@ -28,7 +28,7 @@
   <main id="main" class="wrap prose">
     <p class="eyebrow">Privacy</p>
     <h1>Local in the IDE. License checks only for Pro.</h1>
-    <p>This policy covers the Worktree Workbench and Sheet Bench plugins, version 0.2.0, distributed as GitHub Release zips. It does not describe this website’s hosting logs.</p>
+    <p>This policy covers the Worktree Workbench and Sheet Bench plugins, version 0.2.1, distributed as GitHub Release zips and through an optional custom plugin repository. It does not describe this website’s hosting logs.</p>
 
     <h2>What stays on your machine</h2>
     <p>Both plugins run inside the IDE. Worktree Workbench runs local git commands. Sheet Bench reads and, with Pro, writes local workbook files. Neither plugin includes telemetry, analytics, or advertising.</p>
@@ -38,7 +38,7 @@
       <li>There is no plugin account.</li>
     </ul>
 
-    <h2>The only network calls</h2>
+    <h2>Network calls made by the plugins</h2>
     <p>The free core does not need the network. If you activate Pro, license activation, validation, and deactivation call:</p>
     <ul>
       <li><code>https://api.creem.io/<wbr>v1/client/<wbr>licenses/activate</code></li>
@@ -46,6 +46,10 @@
       <li><code>https://api.creem.io/<wbr>v1/client/<wbr>licenses/deactivate</code></li>
     </ul>
     <p>Those requests carry the license key and an activation instance identifier so Creem can confirm the license. They do not carry source code or workbook contents.</p>
+
+    <h2>Custom plugin repository and IDE update checks</h2>
+    <p>Neither plugin checks for updates, and neither plugin adds or changes plugin repositories in the IDE. The custom plugin repository at <code>https://jetbrains-workbench.vercel.app/updatePlugins.xml</code> is used only if you add it yourself under Settings → Plugins → gear icon → Manage Plugin Repositories.</p>
+    <p>After you add it, the IDE, not the plugin, may request that repository file from this website and download the plugin zip from GitHub Releases when you install or update. Those requests are made by the IDE and are subject to the hosting provider’s and GitHub’s logs. If you never add the repository, the IDE does not contact it.</p>
 
     <h2>Where the license is stored</h2>
     <p>The license key and the activation instance id are stored locally in the IntelliJ PasswordSafe. The time of the last successful validation is stored locally so Pro can keep working for a 7-day offline grace period if the license server cannot be reached.</p>

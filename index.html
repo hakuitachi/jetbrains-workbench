@@ -42,14 +42,14 @@
           <div class="hero-cta">
             <p class="hero-cta-name">Worktree Workbench</p>
             <div class="hero-cta-buttons">
-              <a class="btn btn-primary" href="https://github.com/hakuitachi/worktree-workbench/releases/download/v0.2.0/worktree-workbench-0.2.0.zip">Download free core</a>
+              <a class="btn btn-primary" href="https://github.com/hakuitachi/worktree-workbench/releases/download/v0.2.1/worktree-workbench-0.2.1.zip">Download free core</a>
               <a class="btn btn-secondary" href="https://www.creem.io/payment/prod_4NhPAhmVzo1Cr5J1MEPYFx">Buy Pro · $29 once</a>
             </div>
           </div>
           <div class="hero-cta">
             <p class="hero-cta-name">Sheet Bench</p>
             <div class="hero-cta-buttons">
-              <a class="btn btn-primary" href="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.0/sheetbench-0.2.0.zip">Download free core</a>
+              <a class="btn btn-primary" href="https://github.com/hakuitachi/sheet-bench/releases/download/v0.2.1/sheetbench-0.2.1.zip">Download free core</a>
               <a class="btn btn-secondary" href="https://www.creem.io/payment/prod_570n34Bmhz1EHXQwPZteRT">Buy Pro · $39 once</a>
             </div>
           </div>
@@ -113,7 +113,7 @@
         <div class="section-head">
           <p class="kicker">Free vs Pro</p>
           <h2>Use the core for free. Pay once for the rest.</h2>
-          <p>Version 0.2.0 splits each plugin the same way: the free core is useful on its own, and Pro unlocks the heavier workflow. Licenses are one-time, not a subscription.</p>
+          <p>Version 0.2.1 splits each plugin the same way: the free core is useful on its own, and Pro unlocks the heavier workflow. Licenses are one-time, not a subscription.</p>
         </div>
         <div class="compare-stack">
           <div class="table-wrap">
@@ -172,6 +172,19 @@
         <li><strong>Restart the IDE</strong><span>Restart when prompted. The free core is ready. Activate Pro later in license settings if you want the paid features.</span></li>
       </ol>
       <p class="note">Settings → Plugins → Gear → Install Plugin from Disk. IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, 2024.2 and newer.</p>
+
+      <div class="section-head" id="custom-repository" style="margin-top: 2.5rem">
+        <p class="kicker">Optional</p>
+        <h2>Install from the custom plugin repository</h2>
+        <p>To let the IDE offer installs and updates, add the repository yourself. The plugins do not add it for you.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Open plugin settings</strong><span>Open <strong>Settings</strong> (on macOS, <strong>Preferences</strong>) and go to <strong>Plugins</strong>.</span></li>
+        <li><strong>Manage repositories</strong><span>Click the gear icon and choose <strong>Manage Plugin Repositories…</strong>.</span></li>
+        <li><strong>Add the repository</strong><span>Click <strong>+</strong> and add <code>https://jetbrains-workbench.vercel.app/updatePlugins.xml</code>.</span></li>
+        <li><strong>Install or update</strong><span>On the <strong>Marketplace</strong> tab, search for the plugin and install or update it. Restart the IDE when prompted.</span></li>
+      </ol>
+      <p class="note">Settings → Plugins → Gear → Manage Plugin Repositories. The repository lists Worktree Workbench and Sheet Bench, and downloads come from GitHub Releases.</p>
       </div>
     </section>
 
@@ -196,7 +209,7 @@
           </details>
           <details>
             <summary>Do the plugins send my code or files anywhere?</summary>
-            <p>No. Repository and workbook work stays in the IDE. There is no telemetry. Only Pro license activation, validation, and deactivation call Creem. Details are on the <a href="/privacy/">privacy page</a>.</p>
+            <p>No. Repository and workbook work stays in the IDE. There is no telemetry. The plugins themselves call Creem only for Pro license activation, validation, and deactivation. If you add the custom plugin repository, the IDE checks it for updates. Details are on the <a href="/privacy/">privacy page</a>.</p>
           </details>
           <details>
             <summary>What if I am offline after activating Pro?</summary>

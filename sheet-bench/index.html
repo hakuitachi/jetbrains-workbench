@@ -23,7 +23,7 @@
       "name": "Sheet Bench",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "softwareVersion": "0.2.0",
+      "softwareVersion": "0.2.1",
       "description": "IntelliJ Platform plugin that views Excel .xlsx and .xlsm workbooks in the IDE. The free core covers viewing and search. Pro adds editing, save, and workbook comparison.",
       "url": "https://jetbrains-workbench.vercel.app/sheet-bench/",
       "image": "https://jetbrains-workbench.vercel.app/assets/sheetbench-01-overview.png",
@@ -114,7 +114,7 @@
       <div class="wrap product-hero-grid">
         <div>
           <a class="crumb" href="/">Workbench / Sheet Bench</a>
-          <p class="eyebrow">Version 0.2.0 · Free core + Pro</p>
+          <p class="eyebrow">Version 0.2.1 · Free core + Pro</p>
           <h1>Excel workbooks, open beside your code.</h1>
           <p class="lede">Sheet Bench opens <code>.xlsx</code> and <code>.xlsm</code> files in the IDE, one tab per worksheet. The free core covers viewing, formats, and search. Pro adds editing, save, and cell-by-cell comparison. CSV and TSV keep their existing editors.</p>
           <div class="hero-actions">
@@ -200,16 +200,29 @@
         <div class="section-head">
           <p class="kicker">Install</p>
           <h2>Install Plugin from Disk</h2>
-          <p>Download <code>sheetbench-0.2.0.zip</code> from the release, then install it from disk.</p>
+          <p>Download <code>sheetbench-0.2.1.zip</code> from the release, then install it from disk.</p>
         </div>
         <ol class="steps">
         <li><strong>Download the zip</strong><span>Get the plugin archive from the latest GitHub Release. Keep the <code>.zip</code> as it is. Do not unpack it.</span></li>
         <li><strong>Open plugin settings</strong><span>In the IDE, open <strong>Settings</strong> (on macOS, <strong>Preferences</strong>) and go to <strong>Plugins</strong>.</span></li>
-        <li><strong>Install from disk</strong><span>Click the gear icon, choose <strong>Install Plugin from Disk…</strong>, and select <code>sheetbench-0.2.0.zip</code>.</span></li>
+        <li><strong>Install from disk</strong><span>Click the gear icon, choose <strong>Install Plugin from Disk…</strong>, and select <code>sheetbench-0.2.1.zip</code>.</span></li>
         <li><strong>Restart the IDE</strong><span>Restart when prompted. The free core is ready. Activate Pro later in license settings if you want the paid features.</span></li>
       </ol>
       <p class="note">Settings → Plugins → Gear → Install Plugin from Disk. IntelliJ IDEA, PyCharm, and other IntelliJ-based IDEs, 2024.2 and newer.</p>
         <p class="note">Activate Pro under Settings → Tools → Sheet Bench. Compare is also available from Tools → Compare Excel Workbooks… when Pro is active.</p>
+
+      <div class="section-head" id="custom-repository" style="margin-top: 2.5rem">
+        <p class="kicker">Optional</p>
+        <h2>Install from the custom plugin repository</h2>
+        <p>To let the IDE offer installs and updates, add the repository yourself. The plugins do not add it for you.</p>
+      </div>
+      <ol class="steps">
+        <li><strong>Open plugin settings</strong><span>Open <strong>Settings</strong> (on macOS, <strong>Preferences</strong>) and go to <strong>Plugins</strong>.</span></li>
+        <li><strong>Manage repositories</strong><span>Click the gear icon and choose <strong>Manage Plugin Repositories…</strong>.</span></li>
+        <li><strong>Add the repository</strong><span>Click <strong>+</strong> and add <code>https://jetbrains-workbench.vercel.app/updatePlugins.xml</code>.</span></li>
+        <li><strong>Install or update</strong><span>On the <strong>Marketplace</strong> tab, search for Sheet Bench and install or update it. Restart the IDE when prompted.</span></li>
+      </ol>
+      <p class="note">Settings → Plugins → Gear → Manage Plugin Repositories. The repository lists Worktree Workbench and Sheet Bench, and downloads come from GitHub Releases.</p>
       </div>
     </section>
 
